@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms pingx_reentrancy_blocked
+#print axioms pingx_underpaid_rejected
+#print axioms pingx_zero_owner_rejected
+#print axioms pingx_mint_preserves_cap
+#print axioms pingx_mint_conserves_supply_diff
+end LeanVerify
